@@ -1,0 +1,9 @@
+{
+  "appId": "com.joeyfernsd.amcheatlas",
+  "appName": "Amche Atlas",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#000000"
+  }
+}

@@ -33,3 +33,6 @@ test-results/
 # Temporary files
 *.tmp
 *.temp
+
+# Capacitor iOS project (generated on the CI runner by `npx cap add ios`)
+ios/
